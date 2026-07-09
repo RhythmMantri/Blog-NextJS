@@ -27,7 +27,7 @@ async function handler(req, res) {
 
         let client;
 
-        const connectionString =`mongodb+srv://${process.env.mongodb_username}:${process.env.mongodb_password}@${process.env.mongodb_cluster}.pjl9q43.mongodb.net/${mongodb_database}?appName=Cluster0`
+        const connectionString =`mongodb+srv://${process.env.mongodb_username}:${process.env.mongodb_password}@${process.env.mongodb_cluster}.pjl9q43.mongodb.net/${process.env.mongodb_database}?appName=Cluster0`
 
 
         try {
